@@ -195,3 +195,8 @@ PAGES = [
     ],
 },
 ]
+
+
+# --- 2 dic 2026: model RoboAsig: caseta de oferta sus duce la unealta site-ului
+import site_robotgazon as _s_top
+_s_top.SITE['top_offer'] = {'text': '<b>Ce robot ți se potrivește?</b> Suprafață, pantă, obstacole: recomandarea în 6 întrebări.', 'href': '/selector-robot-tuns-iarba.html', 'btn': 'Află ce robot îți trebuie'}
