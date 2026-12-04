@@ -217,3 +217,52 @@ for _x in _p_aff.PRODUCTS:
     if _u['img']:
         _x['img'], _x['img_credit'] = _u['img'], _u['img_credit']
     _x['meta'] = _x.get('meta', '').replace(_u['old'], _u['price'].split(' (')[0])
+
+
+# --- 4 dic 2026: portada escaparate (build.py showcase) cu 3 roboți
+import site_robotgazon as _s_show
+_SVG = """<svg class="xh-svg" viewBox="0 0 900 420" role="img" aria-label="Animație: un robot de tuns iarba lasă dungi pe gazon">
+<defs><linearGradient id="xsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d3b2a" stop-opacity="0"/><stop offset="1" stop-color="#1d3b2a" stop-opacity=".6"/></linearGradient>
+<clipPath id="xlawn"><path d="M60 250 L840 250 L900 410 L0 410z"/></clipPath></defs>
+<circle cx="760" cy="80" r="34" fill="#ffd36b" opacity=".9"/>
+<path d="M120 250V170l70-50 70 50v80z" fill="#2a3a30"/><rect x="170" y="200" width="40" height="50" fill="#1a241e"/>
+<g fill="#2e5a3a"><circle cx="330" cy="200" r="38"/><circle cx="370" cy="215" r="30"/><rect x="345" y="220" width="8" height="30" fill="#3b2a1a"/></g>
+<path d="M60 250 L840 250 L900 410 L0 410z" fill="#2f8f4e"/>
+<g clip-path="url(#xlawn)"><rect class="xm-s1" x="0" y="250" width="900" height="40" fill="#3fae62"/><rect class="xm-s2" x="0" y="330" width="900" height="40" fill="#3fae62"/></g>
+<path d="M60 250 L840 250" stroke="#1f6b39" stroke-width="3"/>
+<g class="xm-bot"><ellipse cx="0" cy="22" rx="46" ry="8" fill="#000" opacity=".25"/><path d="M-44 14 Q-40 -10 0 -12 Q40 -10 44 14z" fill="#f2f4f7"/><rect x="-44" y="10" width="88" height="10" rx="5" fill="#1f2a33"/>
+<circle cx="-30" cy="20" r="8" fill="#111"/><circle cx="30" cy="20" r="8" fill="#111"/><rect x="-6" y="-26" width="12" height="16" rx="3" fill="#1f2a33"/><circle class="xm-led" cx="0" cy="-28" r="3"/></g>
+<text class="xm-cap" x="450" y="140" text-anchor="middle">fără fir de perimetru</text>
+</svg>"""
+_s_show.SITE['showcase'] = {
+    'acc': '#1b9a52', 'glow': '#7be3a1', 'hero_bg': '#1d3b2a',
+    'eyebrow': 'Roboți de tuns iarba 2026', 'h1': 'Gazonul se tunde singur. Tu doar te uiți.',
+    'sub': 'Fără fir îngropat în curte. Trei roboți, pentru curți mici, medii și mari.',
+    'cta1': ('Vezi cei 3 roboți', '#gama'), 'cta2': ('Ce robot îți trebuie?', '/selector-robot-tuns-iarba.html'),
+    'svg': _SVG,
+    'css': """.xm-bot{animation:xmb 10s ease-in-out infinite}.xm-s1{transform-origin:0 0;animation:xms1 10s ease-in-out infinite}.xm-s2{transform-origin:900px 0;animation:xms2 10s ease-in-out infinite}
+.xm-led{fill:#7be3a1;animation:xml 1.2s infinite}.xm-cap{font:600 22px Inter,system-ui,sans-serif;fill:#a1a1a6;opacity:0;animation:xmc 10s infinite}
+@keyframes xmb{0%{transform:translate(40px,262px)}45%{transform:translate(860px,262px)}50%{transform:translate(860px,345px)}95%{transform:translate(40px,345px)}100%{transform:translate(40px,262px)}}
+@keyframes xms1{0%{transform:scaleX(0)}45%,95%{transform:scaleX(1)}100%{transform:scaleX(0)}}@keyframes xms2{0%,50%{transform:scaleX(0)}95%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+@keyframes xml{50%{opacity:.2}}@keyframes xmc{0%,10%{opacity:0}20%,85%{opacity:1}100%{opacity:0}}""",
+    'nav': [('#galerie', 'Pe scurt'), ('#cifre', 'În cifre'), ('#gama', 'Cei 3 roboți'), ('#fata-in-fata', 'Față în față'), ('#situatii', 'Ghiduri'), ('#compara', 'Comparator')],
+    'gallery_h': 'Pe scurt.', 'gallery_p': 'Alege după mărimea curții. Glisează.',
+    'gallery': [('ecovacs-goat-o600-rtk', '2.999 lei.', 'Cel mai ieftin robot fără fir de perimetru.'),
+                ('segway-navimow-i105e', '500 m².', 'Cel mai simplu mod de a renunța la fir.'),
+                ('segway-navimow-x450e', '5.000 m².', 'Pentru curți mari și pensiuni.')],
+    'stats_h': 'În cifre.', 'stats_p': 'Ce primești, pe scurt.',
+    'stats': [('0', 'm', 'cablu de perimetru', 'navigare RTK, fără fir îngropat'), ('600', 'm²', 'Ecovacs GOAT O600 RTK', 'curți mici, sub 3.000 lei'),
+              ('500', 'm²', 'Segway Navimow i105E', 'lățime de tăiere 18 cm'), ('5000', 'm²', 'Segway Navimow X450E', 'lățime de tăiere 43 cm')],
+    'stats_note': 'Suprafețele sunt cele recomandate de producători, pentru curți fără obstacole mari. Cu pante, copaci și multe colțuri, alege un model cu o treaptă peste.',
+    'stats_cta': ('Află ce robot îți trebuie', '/selector-robot-tuns-iarba.html'),
+    'line_h': 'Cei 3 roboți.', 'line_p': 'Am păstrat doar ce merită: câte unul pentru fiecare mărime de curte.',
+    'line': [('ecovacs-goat-o600-rtk', '600 m²'), ('segway-navimow-i105e', '500 m²'), ('segway-navimow-x450e', '5.000 m²')],
+    'cmp_h': 'Cel mai ieftin sau cel mai cunoscut?', 'cmp_p': 'Doi roboți fără fir pentru curți mici, față în față.',
+    'cmp': [('ecovacs-goat-o600-rtk', [('Suprafață', '~600 m²'), ('Navigare', 'RTK'), ('Fir perimetral', 'nu'), ('Tracțiune', 'pe două roți'), ('Preț', '2.999 lei')]),
+            ('segway-navimow-i105e', [('Suprafață', '500 m²'), ('Navigare', 'RTK + AI'), ('Fir perimetral', 'nu'), ('Lățime tăiere', '18 cm'), ('Preț', '4.290 lei')])],
+    'sit_h': 'Înainte să cumperi.', 'sit_p': 'Ghidurile care răspund la întrebările reale.',
+    'sit': [('/robot-cu-fir-sau-fara-fir.html', '📡', 'Cu fir sau fără fir?', 'Ce câștigi cu RTK și ce pierzi.', '#1b5e3a', '#0a2416'),
+            ('/robot-tuns-iarba-panta.html', '⛰️', 'Robot pentru pantă', 'Cât de abruptă poate fi curtea.', '#5a4a1b', '#211b08'),
+            ('/cat-costa-robot-tuns-iarba.html', '💰', 'Cât costă un robot', 'Prețuri reale și costuri ascunse.', '#1f3a5f', '#0b1622'),
+            ('/robot-tuns-iarba-iarna.html', '❄️', 'Robotul iarna', 'Cum îl păstrezi până în primăvară.', '#3d3d45', '#121216')],
+}
