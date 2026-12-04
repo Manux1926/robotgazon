@@ -200,3 +200,20 @@ PAGES = [
 # --- 2 dic 2026: model RoboAsig: caseta de oferta sus duce la unealta site-ului
 import site_robotgazon as _s_top
 _s_top.SITE['top_offer'] = {'text': '<b>Ce robot ți se potrivește?</b> Suprafață, pantă, obstacole: recomandarea în 6 întrebări.', 'href': '/selector-robot-tuns-iarba.html', 'btn': 'Află ce robot îți trebuie'}
+
+
+# --- 4 dic 2026: linkuri de afiliere Profitshare (site aprobat 4 dic) + fotografii de produs de la magazin
+import site_robotgazon_p as _p_aff
+_AFF = {
+    'ecovacs-goat-o600-rtk': {'price': '2.999 lei', 'price_ron': 2999, 'old': '~3.690 lei', 'link': 'https://l.profitshare.ro/l/17828756', 'link_label': 'Vezi oferta la Dwyn', 'store': 'pagina produsului la Dwyn.ro', 'price_note': 'Preț văzut la Dwyn.ro pe 4 decembrie 2026. Verifică prețul actual.', 'img': 'https://www.dwyn.ro/images/products/img_202606122129/453361/full/ecovacs-robot-de-tuns-iarba-ecovacs-goat-o600-rtk-600-m-navigatie-rtk-latime-taiere-19-cm-acumulator-2500-mah-gri-1478071.jpg', 'img_credit': 'Foto: Dwyn.ro'},
+    'segway-navimow-x450e': {'price': '16.915 lei', 'price_ron': 16915, 'old': '~16.490 lei', 'link': 'https://l.profitshare.ro/l/17828762', 'link_label': 'Vezi oferta la Dwyn', 'store': 'pagina produsului la Dwyn.ro', 'price_note': 'Preț văzut la Dwyn.ro pe 4 decembrie 2026. Verifică prețul actual.', 'img': 'https://www.dwyn.ro/images/products/img_202512311121/407821/full/navimow-by-segway-grass-mower-robot-x450e-aa12-06-03-0008-segway-navimow-1295188.jpg', 'img_credit': 'Foto: Dwyn.ro'},
+}
+for _x in _p_aff.PRODUCTS:
+    _u = _AFF.get(_x['slug'])
+    if not _u:
+        continue
+    for _k in ('price', 'price_ron', 'link', 'link_label', 'store', 'price_note'):
+        _x[_k] = _u[_k]
+    if _u['img']:
+        _x['img'], _x['img_credit'] = _u['img'], _u['img_credit']
+    _x['meta'] = _x.get('meta', '').replace(_u['old'], _u['price'].split(' (')[0])
