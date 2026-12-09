@@ -266,3 +266,9 @@ _s_show.SITE['showcase'] = {
             ('/cat-costa-robot-tuns-iarba.html', '💰', 'Cât costă un robot', 'Prețuri reale și costuri ascunse.', '#1f3a5f', '#0b1622'),
             ('/robot-tuns-iarba-iarna.html', '❄️', 'Robotul iarna', 'Cum îl păstrezi până în primăvară.', '#3d3d45', '#121216')],
 }
+
+# --- 4 dic 2026 (3): video real în erou + i105E fără fundal (imagine oficială Segway Navimow)
+_s_show.SITE['showcase']['video'] = {'src': '/media/robot-hero.mp4', 'poster': '/media/robot-hero.jpg', 'credit': 'Video: Pixabay'}
+for _x in _p_aff.PRODUCTS:
+    if _x['slug'] == 'segway-navimow-i105e':
+        _x['img'], _x['img_credit'] = 'https://navimow.segway.com/cdn/shop/files/i105-square-right.png?v=1768186716', 'Foto: Segway Navimow'
