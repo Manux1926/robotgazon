@@ -272,3 +272,106 @@ _s_show.SITE['showcase']['video'] = {'src': '/media/robot-hero.mp4', 'poster': '
 for _x in _p_aff.PRODUCTS:
     if _x['slug'] == 'segway-navimow-i105e':
         _x['img'], _x['img_credit'] = 'https://navimow.segway.com/cdn/shop/files/i105-square-right.png?v=1768186716', 'Foto: Segway Navimow'
+
+# --- 17 dic 2026: 2 articole de cumpărare (Search Console: „roboti gazon”, „robot de tuns iarba”, „robot de taiat iarba”)
+_MICA_BODY = """<p>Cele mai multe curți din România au între 200 și 600 m² de gazon. Pentru ele nu are rost un robot de 1.000 m² sau unul profesional: plătești pentru o baterie și o suprafață pe care nu le folosești. Iată ce alegi dacă ai o curte mică.</p>
+<div class="box info"><b>Pe scurt:</b> curte plană și deschisă: <a href="/ecovacs-goat-o600-rtk.html">Ecovacs GOAT O600 RTK</a> (cel mai mic buget) sau <a href="/segway-navimow-i105e.html">Segway Navimow i105E</a>. Curte cu pantă sau borduri: <a href="/segway-navimow-i206-awd.html">Navimow i206 AWD</a>. Toate trei merg fără fir de perimetru.</div>
+
+<h2>Cele 3 modele potrivite pentru o curte mică</h2>
+<div class="tw"><table class="t"><tr><th>Model</th><th>Suprafață</th><th>Tracțiune</th><th>Navigație</th><th class="n">Preț văzut</th></tr>
+<tr><td><a href="/ecovacs-goat-o600-rtk.html">Ecovacs GOAT O600 RTK</a></td><td>~600 m²</td><td>2 roți</td><td>RTK</td><td class="n">2.999 lei (Dwyn.ro, 4 dec. 2026)</td></tr>
+<tr><td><a href="/segway-navimow-i105e.html">Segway Navimow i105E</a></td><td>până la 500 m²</td><td>2 roți</td><td>GPS-RTK + cartografiere AI</td><td class="n">4.290 lei (Hornbach, nov. 2026)</td></tr>
+<tr><td><a href="/segway-navimow-i206-awd.html">Segway Navimow i206 AWD</a></td><td>până la 600 m²</td><td>integrală (AWD)</td><td>GPS-RTK + Vision AI</td><td class="n">4.790 lei (Hornbach, nov. 2026)</td></tr></table></div>
+<p class="note">Prețuri cu TVA, văzute la datele indicate. Se schimbă des, mai ales primăvara; verifică prețul actual în magazin.</p>
+
+<h2>Cum alegi în 3 întrebări</h2>
+<ol><li><strong>Curtea e plană?</strong> Dacă da, un model cu 2 roți motrice e suficient. Dacă ai pantă, taluz sau borduri de urcat, ia tracțiune integrală (i206 AWD). Detalii în <a href="/robot-tuns-iarba-panta.html">ghidul pentru pantă</a>.</li>
+<li><strong>Vezi cerul din toată curtea?</strong> Modelele RTK au nevoie de semnal GPS bun. Copacii deși, casele înalte sau streșinile mari lângă gazon pot face robotul să se rătăcească. În curțile foarte umbrite, un model cu LiDAR (Navimow i210) se descurcă mai bine.</li>
+<li><strong>Cât buget ai?</strong> Sub 3.000 de lei: GOAT O600. În jur de 4.300 de lei: i105E, cu aplicația și ecosistemul Segway. Cu 500 de lei în plus primești tracțiune integrală (i206 AWD).</li></ol>
+
+<h2>Nu cumpăra mai mult decât îți trebuie</h2>
+<p>Suprafața din fișa tehnică e un maxim. Un robot de 500 m² pe o curte de 450 m² lucrează aproape tot timpul; unul de 600 m² are rezervă. Dar un robot de 1.000 m² pe 300 m² înseamnă doar bani dați pe o baterie mai mare. Regula simplă: alege un model cu 20–30% peste suprafața ta reală de gazon, nu peste suprafața terenului.</p>
+
+<h2>Ce mai trebuie să știi</h2>
+<ul><li><strong>Marginile.</strong> Cu 18 cm lățime de tăiere, robotul nu ajunge perfect lângă garduri și ziduri. Vei folosi în continuare trimmerul, dar mult mai rar.</li>
+<li><strong>Stația de încărcare.</strong> Pune-o într-un loc ferit, cu priză aproape și cu vedere spre cer pentru antena RTK.</li>
+<li><strong>Iarna.</strong> Robotul se depozitează în interior; vezi <a href="/robot-tuns-iarba-iarna.html">cum îl păstrezi până în primăvară</a>.</li>
+<li><strong>Când cumperi.</strong> Reducerile la modelele din anul anterior apar de obicei toamna și iarna; modelele noi vin primăvara.</li></ul>
+<p>Nu ești sigur? Răspunde la 6 întrebări în <a href="/selector-robot-tuns-iarba.html">selectorul de robot</a> sau vezi <a href="/cat-costa-robot-tuns-iarba.html">toate prețurile</a>.</p>"""
+
+_MICA_FAQ = [
+    ('Ce robot de tuns iarba e bun pentru o curte de 300–500 m²?',
+     'Pentru o curte plană și deschisă: Ecovacs GOAT O600 RTK (cel mai mic preț) sau Segway Navimow i105E. Dacă ai pantă sau borduri, Navimow i206 AWD, cu tracțiune integrală. Toate trei merg fără fir de perimetru.'),
+    ('Care e cel mai ieftin robot fără fir de perimetru?',
+     'Dintre modelele pe care le urmărim, Ecovacs GOAT O600 RTK, văzut la 2.999 lei pe Dwyn.ro pe 4 decembrie 2026, pentru circa 600 m².'),
+    ('Merge un robot RTK într-o curte cu mulți copaci?',
+     'Poate avea probleme: modelele RTK au nevoie de vedere bună spre cer. Într-o curte foarte umbrită, un model cu LiDAR sau cu camere se descurcă mai bine.'),
+]
+
+_MERITA_BODY = """<p>Un robot de tuns iarba costă cât o mașină de tuns bună plus încă pe atât. Merită? Depinde mai ales de cât de mult îți prețuiești timpul. Am făcut calculul pe 5 ani pentru o curte obișnuită de 500 m².</p>
+<div class="box info"><b>Pe scurt:</b> la un robot de ~4.300 de lei folosit 5 ani, plătești în jur de 860 de lei pe an. Dacă tunsul îți ia o oră pe săptămână din martie până în octombrie, asta înseamnă circa 30 de ore câștigate pe an, adică aproximativ 29 de lei pe oră de timp liber.</div>
+
+<h2>Calculul pe 5 ani</h2>
+<div class="tw"><table class="t"><tr><th>Element</th><th>Ipoteză</th><th class="n">Rezultat</th></tr>
+<tr><td>Preț robot (Navimow i105E)</td><td>4.290 lei, Hornbach, nov. 2026</td><td class="n">4.290 lei</td></tr>
+<tr><td>Durata de folosire</td><td>5 sezoane</td><td class="n">~858 lei / an</td></tr>
+<tr><td>Timp de tuns manual</td><td>~1 oră / săptămână, ~30 de săptămâni pe an</td><td class="n">~30 ore / an</td></tr>
+<tr><td>Cost pe oră câștigată</td><td>858 lei / 30 ore</td><td class="n">~29 lei / oră</td></tr>
+<tr><td>Varianta cu GOAT O600 RTK</td><td>2.999 lei / 5 ani / 30 ore</td><td class="n">~20 lei / oră</td></tr></table></div>
+<p class="note">Calcul ilustrativ cu ipotezele din tabel. Nu include mașina de tuns pe care n-o mai cumperi (sau pe care o vinzi), cuțitele de schimb, curentul și eventualele reparații. Pune propriile cifre: dacă tunsul îți ia două ore pe săptămână, costul pe oră se înjumătățește.</p>
+
+<h2>Când merită</h2>
+<ul><li>Ai <strong>peste 200–300 m² de gazon</strong> și îl tunzi des.</li>
+<li>Vrei <strong>gazon tuns mereu</strong>, nu o dată la două săptămâni: robotul taie puțin și des, iar iarba tăiată mărunt rămâne pe sol ca îngrășământ (mulcire).</li>
+<li>Pleci des de acasă sau ai o casă de vacanță: robotul lucrează singur, după program.</li>
+<li>Vrei <strong>liniște</strong>: un robot face mult mai puțin zgomot decât o mașină cu motor pe benzină.</li></ul>
+
+<h2>Când nu merită</h2>
+<ul><li>Ai sub 100–150 m² de iarbă: o mașină de tuns electrică ieftină rezolvă treaba în câteva minute.</li>
+<li>Curtea e plină de obstacole mici, jucării, unelte lăsate pe gazon, sau e foarte fragmentată.</li>
+<li>Gazonul e foarte denivelat sau are pante mari și nu vrei să plătești pentru tracțiune integrală.</li>
+<li>Nu ai unde ține stația de încărcare și robotul ferit de furt.</li></ul>
+
+<h2>Costuri pe care le uiți</h2>
+<ul><li><strong>Marginile:</strong> tot vei folosi trimmerul pe lângă garduri și ziduri.</li>
+<li><strong>Cuțitele:</strong> se schimbă de câteva ori pe sezon; sunt ieftine, dar sunt un cost recurent.</li>
+<li><strong>Iarna:</strong> robotul trebuie curățat și depozitat în interior; vezi <a href="/robot-tuns-iarba-iarna.html">cum îl pregătești</a>.</li></ul>
+<p>Dacă ai decis că merită, vezi <a href="/robot-tuns-iarba-curte-mica.html">ce model alegi pentru o curte mică</a> sau <a href="/cel-mai-bun-robot-tuns-iarba-2026.html">clasamentul pe toate suprafețele</a>.</p>"""
+
+_MERITA_FAQ = [
+    ('Merită un robot de tuns iarba pentru 500 m²?',
+     'Pentru mulți proprietari, da. La un robot de circa 4.300 de lei folosit 5 ani și o oră de tuns economisită pe săptămână, costul este de aproximativ 29 de lei pe oră de timp liber, plus avantajul unui gazon tuns mereu.'),
+    ('Cât durează un robot de tuns iarba?',
+     'Calculul nostru presupune 5 sezoane. Durata reală depinde de îngrijire, de depozitarea pe timpul iernii și de baterie.'),
+    ('Mai am nevoie de mașină de tuns dacă iau robot?',
+     'De regulă nu pentru suprafața principală. Pentru margini și colțuri vei folosi în continuare un trimmer.'),
+]
+
+PAGES.append({
+    'slug': 'robot-tuns-iarba-curte-mica',
+    'date': '2026-12-17',
+    'date_ro': '17 decembrie 2026',
+    'title': 'Robot de tuns iarba pentru curte mică (sub 600 m²) 2026',
+    'kind': 'article',
+    'short': 'Robot pentru curte mică',
+    'desc': 'Ce robot de tuns iarba alegi pentru o curte de 200–600 m² în 2026: Ecovacs GOAT O600 RTK, Navimow i105E sau i206 AWD. Prețuri, pante, copaci și greșelile de evitat.',
+    'h1': 'Robot de tuns iarba pentru o curte mică: ce alegi în 2026',
+    'lead': 'Trei modele fără fir de perimetru, de la 2.999 de lei, și cum alegi între ele în trei întrebări.',
+    'body': _MICA_BODY,
+    'faq': _MICA_FAQ,
+})
+PAGES.append({
+    'slug': 'merita-robot-tuns-iarba',
+    'date': '2026-12-17',
+    'date_ro': '17 decembrie 2026',
+    'title': 'Merită un robot de tuns iarba? Calculul pe 5 ani',
+    'kind': 'article',
+    'short': 'Merită un robot?',
+    'desc': 'Merită un robot de tuns iarba? Calcul pe 5 ani pentru o curte de 500 m²: cât costă pe an, câte ore câștigi, când merită și când e mai bună o mașină de tuns.',
+    'h1': 'Merită un robot de tuns iarba? Calculul pe 5 ani',
+    'lead': 'Cât plătești pe an, câte ore câștigi și în ce situații e mai bună o mașină de tuns clasică.',
+    'body': _MERITA_BODY,
+    'faq': _MERITA_FAQ,
+})
+_s_show.SITE['showcase']['sit'] = [('/robot-tuns-iarba-curte-mica.html', '🏡', 'Curte mică', 'Ce alegi sub 600 m².', '#2f6b3a', '#0f2414'),
+                                   ('/merita-robot-tuns-iarba.html', '⏱️', 'Merită?', 'Calculul pe 5 ani.', '#1f3a5f', '#0b1622')] + [x for x in _s_show.SITE['showcase']['sit'] if x[0] not in ('/robot-tuns-iarba-curte-mica.html', '/merita-robot-tuns-iarba.html')][:2]
