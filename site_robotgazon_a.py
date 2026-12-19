@@ -375,3 +375,116 @@ PAGES.append({
 })
 _s_show.SITE['showcase']['sit'] = [('/robot-tuns-iarba-curte-mica.html', '🏡', 'Curte mică', 'Ce alegi sub 600 m².', '#2f6b3a', '#0f2414'),
                                    ('/merita-robot-tuns-iarba.html', '⏱️', 'Merită?', 'Calculul pe 5 ani.', '#1f3a5f', '#0b1622')] + [x for x in _s_show.SITE['showcase']['sit'] if x[0] not in ('/robot-tuns-iarba-curte-mica.html', '/merita-robot-tuns-iarba.html')][:2]
+
+# --- 19 dic 2026: 2 pagini noi pe căutări exacte: GOAT O600 vs i105E + robot profesional
+_VS_BODY = """<p>Ecovacs GOAT O600 RTK și Segway Navimow i105E sunt cei mai ieftini roboți de tuns fără fir de perimetru de pe piața din România. Amândoi sunt pentru curți de până la circa 600 m², amândoi se orientează prin RTK și camere cu AI. Diferențele sunt la preț, pante și înălțimea de tăiere.</p>
+<div class="box info"><b>Pe scurt:</b> <b>GOAT O600 RTK</b> e mai ieftin (2.999 lei) și urcă pante mai mari (45%, față de 30%). <b>Navimow i105E</b> (4.290 lei) e mai ușor, vine de la marca cu cea mai mare experiență în roboții fără fir și se găsește la Hornbach. Pentru o curte plană, ambele fac treaba; dacă ai pantă, GOAT are avantaj.</div>
+
+<h2>Specificații față în față</h2>
+<div class="tw"><table class="t"><tr><th></th><th>Ecovacs GOAT O600 RTK</th><th>Segway Navimow i105E</th></tr>
+<tr><td>Preț (decembrie 2026)</td><td>2.999 lei</td><td>4.290 lei</td></tr>
+<tr><td>Suprafață</td><td>până la 600 m²</td><td>recomandat 500 m², maximum 600 m²</td></tr>
+<tr><td>Lățime de tăiere</td><td>19 cm</td><td>18 cm</td></tr>
+<tr><td>Înălțime de tăiere</td><td>30–80 mm</td><td>20–60 mm</td></tr>
+<tr><td>Pantă maximă</td><td>45% (24°)</td><td>30% (17°)</td></tr>
+<tr><td>Navigare</td><td>RTK multi-fusion + cameră AI</td><td>RTK + Vision AI</td></tr>
+<tr><td>Acumulator</td><td>4.000 mAh</td><td>2,5 Ah</td></tr>
+<tr><td>Greutate</td><td>14,7 kg</td><td>10,9 kg</td></tr>
+<tr><td>Rezistență la apă</td><td>IPX6</td><td>IP66</td></tr>
+<tr><td>Fir de perimetru</td><td>nu</td><td>nu</td></tr></table></div>
+<p class="note">Specificații din fișele producătorilor (Ecovacs, Segway Navimow) și ale magazinelor. Prețurile se schimbă des; verifică în magazin.</p>
+
+<h2>Unde câștigă GOAT O600 RTK</h2>
+<ul><li><strong>Prețul.</strong> Cu circa 1.300 de lei mai puțin, e cel mai ieftin robot fără fir din oferta noastră.</li>
+<li><strong>Pantele.</strong> 45% față de 30%: diferența contează dacă ai taluz, șanț sau o curte în pantă.</li>
+<li><strong>Iarba înaltă.</strong> Taie până la 80 mm, util dacă vrei un gazon mai înalt vara.</li>
+<li><strong>Treceri înguste.</strong> Producătorul declară că trece pe culoare de 0,7 m între zone.</li></ul>
+
+<h2>Unde câștigă Navimow i105E</h2>
+<ul><li><strong>Experiența mărcii.</strong> Segway Navimow a fost printre primii producători de roboți fără fir pentru curți obișnuite și are una dintre cele mai bune evaluări în teste pentru grădini mici.</li>
+<li><strong>Greutatea.</strong> Aproape 4 kg mai ușor, mai ușor de mutat și de depozitat iarna.</li>
+<li><strong>Disponibilitatea.</strong> Se găsește la Hornbach, cu service și piese prin rețeaua magazinului.</li>
+<li><strong>Tunsul scurt.</strong> Coboară la 20 mm, dacă îți place gazonul foarte scurt.</li></ul>
+
+<h2>Ce alegi</h2>
+<div class="tw"><table class="t"><tr><th>Situația ta</th><th>Alegerea</th></tr>
+<tr><td>Curte plană sub 500 m², buget strâns</td><td><a href="/ecovacs-goat-o600-rtk.html">GOAT O600 RTK</a></td></tr>
+<tr><td>Curte cu pantă de 30–45%</td><td><a href="/ecovacs-goat-o600-rtk.html">GOAT O600 RTK</a> sau, pentru siguranță în plus, <a href="/segway-navimow-i206-awd.html">Navimow i206 AWD</a></td></tr>
+<tr><td>Curte plană, vrei marca cu cel mai mult istoric</td><td><a href="/segway-navimow-i105e.html">Navimow i105E</a></td></tr>
+<tr><td>Mulți copaci mari, semnal GPS slab</td><td>niciunul: uită-te la <a href="/segway-navimow-i210-lidar.html">Navimow i210 LiDAR</a></td></tr>
+<tr><td>Peste 600 m²</td><td>niciunul: vezi <a href="/cel-mai-bun-robot-tuns-iarba-2026.html">cel mai bun robot de tuns iarba 2026</a></td></tr></table></div>
+<p>Pentru alte curți mici, vezi și ghidul <a href="/robot-tuns-iarba-curte-mica.html">robot de tuns iarba pentru curte mică</a>.</p>"""
+
+_VS_FAQ = [
+    ('Care e mai bun: Ecovacs GOAT O600 RTK sau Navimow i105E?',
+     'Depinde de curte. GOAT O600 RTK e mai ieftin (2.999 lei) și urcă pante de 45%. Navimow i105E (4.290 lei) e mai ușor și vine de la marca cu mai mult istoric în roboții fără fir. Pe o curte plană de sub 500 m², ambele fac treaba.'),
+    ('Au nevoie de fir de perimetru?',
+     'Nu. Ambele se orientează prin RTK și camere cu AI; zonele de tuns le desenezi din aplicație.'),
+    ('Ce pantă urcă GOAT O600 RTK?',
+     'Producătorul declară 45% (24°). Navimow i105E este declarat pentru 30% (17°).'),
+]
+
+_PRO_BODY = """<p>„Robot de tuns iarba profesional” poate însemna două lucruri: un robot pentru o proprietate mare (1.000–5.000 m²) sau unul folosit de firme, la hoteluri, parcuri și terenuri de sport. Mai jos ai ce îl deosebește de un robot de curte obișnuit și ce modele se găsesc în România în 2026.</p>
+<div class="box info"><b>Pe scurt:</b> pentru o proprietate mare, „profesional” înseamnă lățime de tăiere mare, acumulator mare și tracțiune bună. În oferta noastră: <b>Segway Navimow X450E</b> (până la 5.000 m², 43 cm, 16.915 lei) și <b>Mammotion Luba mini 2 AWD</b> (1.000 m², pante de 80%, 7.649 lei). Roboții comerciali pentru terenuri de sport se vând prin dealeri și au prețuri la cerere.</div>
+
+<h2>Ce face un robot „profesional”</h2>
+<ul><li><strong>Lățime de tăiere mare.</strong> 40 cm sau mai mult, față de 18–22 cm la roboții de curte. Termină de două ori mai repede.</li>
+<li><strong>Acumulator mare.</strong> 10–15 Ah sau mai mult, ca să acopere mii de metri pătrați pe zi.</li>
+<li><strong>Navigare fără fir.</strong> Cu RTK, LiDAR sau camere: pe 5.000 m² nimeni nu mai vrea să îngroape cablu.</li>
+<li><strong>Tracțiune integrală</strong> pentru pante, gazon umed și teren denivelat.</li>
+<li><strong>Gestionare din aplicație.</strong> Mai multe zone, programe diferite, alerte și localizare antifurt.</li></ul>
+
+<h2>Modele pentru suprafețe mari, în 2026</h2>
+<div class="tw"><table class="t"><tr><th>Model</th><th>Suprafață</th><th>Lățime de tăiere</th><th>Punct forte</th><th>Preț</th></tr>
+<tr><td><a href="/segway-navimow-x450e.html">Segway Navimow X450E</a></td><td>până la 5.000 m²</td><td>43 cm</td><td>acumulator de 15 Ah, GPS-RTK</td><td>16.915 lei</td></tr>
+<tr><td><a href="/mammotion-luba-mini-2-awd-1000.html">Mammotion Luba mini 2 AWD 1000</a></td><td>până la 1.000 m²</td><td>20 cm</td><td>pante de până la 80%, AWD</td><td>7.649 lei</td></tr>
+<tr><td><a href="/segway-navimow-i210-lidar.html">Segway Navimow i210 LiDAR</a></td><td>până la 1.000 m²</td><td>22 cm</td><td>LiDAR, merge sub copaci mari</td><td>5.999 lei</td></tr></table></div>
+<p class="note">Prețuri din magazinele din România, decembrie 2026. Verifică prețul la zi înainte de cumpărare.</p>
+
+<h2>Roboți comerciali (parcuri, hoteluri, terenuri de sport)</h2>
+<p>Pentru zeci de mii de metri pătrați există roboți comerciali, gândiți pentru firme de întreținere și administratori de terenuri de sport (de exemplu, gama Husqvarna CEORA). Se vând prin dealeri, de obicei la pachet cu instalare și service, cu prețuri la cerere. Pentru o firmă care întreține mai multe proprietăți mici, de multe ori are mai mult sens o flotă de roboți de curte decât un singur robot comercial.</p>
+
+<h2>Cum alegi</h2>
+<ol><li><strong>Măsoară suprafața reală de gazon</strong>, fără casă, alei și straturi. Alege un robot declarat pentru cel puțin cu 20% mai mult.</li>
+<li><strong>Verifică pantele.</strong> Peste 45%, ai nevoie de un model AWD, cum e Luba mini 2.</li>
+<li><strong>Verifică semnalul.</strong> Cu mulți copaci mari sau clădiri înalte, alege un model cu LiDAR sau camere, nu doar RTK.</li>
+<li><strong>Calculează costul pe an.</strong> Vezi <a href="/merita-robot-tuns-iarba.html">calculul pe 5 ani</a> și <a href="/cat-costa-robot-tuns-iarba.html">cât costă un robot</a>.</li></ol>
+<p>Pentru toate modelele, vezi <a href="/cel-mai-bun-robot-tuns-iarba-2026.html">cel mai bun robot de tuns iarba 2026</a>, iar pentru pante, <a href="/robot-tuns-iarba-panta.html">robotul pentru teren în pantă</a>.</p>"""
+
+_PRO_FAQ = [
+    ('Ce robot de tuns iarba alegi pentru 5.000 m²?',
+     'Din oferta noastră, Segway Navimow X450E: e declarat pentru până la 5.000 m², taie pe 43 cm și are acumulator de 15 Ah. Costa 16.915 lei în decembrie 2026.'),
+    ('Ce robot urcă cele mai mari pante?',
+     'Mammotion Luba mini 2 AWD 1000 este declarat pentru pante de până la 80%, datorită tracțiunii integrale.'),
+    ('Există roboți de tuns iarba pentru terenuri de sport?',
+     'Da, roboți comerciali precum gama Husqvarna CEORA, vânduți prin dealeri, cu instalare și service, la prețuri la cerere.'),
+]
+
+PAGES.append({
+    'slug': 'ecovacs-goat-o600-rtk-vs-navimow-i105e',
+    'date': '2026-12-19',
+    'date_ro': '19 decembrie 2026',
+    'title': 'Ecovacs GOAT O600 RTK vs Navimow i105E: care e mai bun?',
+    'kind': 'article',
+    'short': 'GOAT O600 vs i105E',
+    'desc': 'Ecovacs GOAT O600 RTK (2.999 lei) sau Segway Navimow i105E (4.290 lei)? Comparație: pante, lățime și înălțime de tăiere, acumulator, greutate și ce alegi pentru curtea ta.',
+    'h1': 'Ecovacs GOAT O600 RTK vs Segway Navimow i105E: ce alegi',
+    'lead': 'Cei mai ieftini roboți fără fir de perimetru, față în față: specificații, diferențe și ce alegi pentru curtea ta.',
+    'body': _VS_BODY,
+    'faq': _VS_FAQ,
+})
+PAGES.append({
+    'slug': 'robot-tuns-iarba-profesional',
+    'date': '2026-12-19',
+    'date_ro': '19 decembrie 2026',
+    'title': 'Robot de tuns iarba profesional: modele pentru 1.000–5.000 m²',
+    'kind': 'article',
+    'short': 'Robot profesional',
+    'desc': 'Robot de tuns iarba profesional în 2026: ce îl deosebește de unul de curte, modele pentru suprafețe mari (Navimow X450E, Luba mini 2 AWD), prețuri și cum alegi.',
+    'h1': 'Robot de tuns iarba profesional: ce alegi pentru suprafețe mari',
+    'lead': 'Lățime de tăiere, acumulator, tracțiune și navigare: ce contează pe 1.000–5.000 m² și ce modele se găsesc în România.',
+    'body': _PRO_BODY,
+    'faq': _PRO_FAQ,
+})
+_s_show.SITE['showcase']['sit'] = [('/ecovacs-goat-o600-rtk-vs-navimow-i105e.html', '⚖️', 'GOAT vs i105E', 'Cei mai ieftini fără fir.', '#2f6b3a', '#0f2414'),
+                                   ('/robot-tuns-iarba-profesional.html', '🏟️', 'Profesional', 'Pentru 1.000–5.000 m².', '#1f3a5f', '#0b1622')] + _s_show.SITE['showcase']['sit'][:2]
